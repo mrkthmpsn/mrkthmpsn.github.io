@@ -7,12 +7,14 @@ interface PageWrapperProps {
   pageTitle: string;
   pageMarkdown: string;
   isCategoryPage: boolean;
+  children?: React.ReactNode;
 }
 
 const PageWrapper: React.FC<PageWrapperProps> = ({
   pageTitle,
   pageMarkdown,
   isCategoryPage,
+  children,
 }) => {
   return (
     <>
@@ -28,6 +30,7 @@ const PageWrapper: React.FC<PageWrapperProps> = ({
       </p>
       <div className="article">
         <Markdown>{pageMarkdown}</Markdown>
+        {children}
       </div>
     </>
   );

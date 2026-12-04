@@ -60,6 +60,16 @@ div.card,
   max-width: 80%;
 }
 
+/* Embedded forms (the contact page's Tally form) line up with the text. */
+.article iframe {
+  display: block;
+  min-width: 40%;
+  width: 540px;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 div.card {
   margin-bottom: 20px;
   min-height: 165px;
